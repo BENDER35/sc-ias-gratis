@@ -1,0 +1,66 @@
+# Didactic guide: sc-ias-gratis
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `install_ias.sh` step by step, understand each option and verify the result.
+
+## Before you start
+
+Instalador por terminal de CLIs de IA con plan gratuito, con menú interactivo, espejo automático GitHub ⇄ GitLab, verificación y release en ZIP.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/sc-ias-gratis.git
+cd sc-ias-gratis
+chmod +x install_ias.sh
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./install_ias.sh --help
+```
+
+## Step 3. Run a real case
+
+```bash
+git clone https://github.com/BENDER35/sc-ias-gratis.git
+cd sc-ias-gratis
+chmod +x install_ias.sh scripts/*.sh
+./install_ias.sh
+./install_ias.sh --list     # lista las herramientas y sus comandos
+./install_ias.sh --all      # instala todas
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x install_ias.sh` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: Instalador por terminal de CLIs de IA con plan gratuito, con menú interactivo, espejo automático GitHub ⇄ GitLab, verificación y release en ZIP..

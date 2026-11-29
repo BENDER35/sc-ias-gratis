@@ -1,0 +1,57 @@
+# sc-ias-gratis
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentación en castellán, inglés y bable/asturianu.
+
+## Descripción
+
+Instalador por terminal de CLIs de IA con plan gratuito, con menú interactivo, espejo automáticu GitHub ⇄ GitLab, verificación y release en ZIP.
+
+## Ficheros principales
+
+- `install_ias.sh`
+- `scripts/mirror.sh`
+- `scripts/release.sh`
+- `scripts/verify.sh`
+
+
+## Requisitos
+
+- Git y un terminal con Bash (Linux, macOS o WSL).
+- Python 3 o PowerShell, según el script.
+- Permisos d’execución: `chmod +x *.sh`.
+
+## Instalación
+
+```bash
+git clone https://github.com/BENDER35/sc-ias-gratis.git
+cd sc-ias-gratis
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usu
+
+```bash
+git clone https://github.com/BENDER35/sc-ias-gratis.git
+cd sc-ias-gratis
+chmod +x install_ias.sh scripts/*.sh
+./install_ias.sh
+./install_ias.sh --list     # lista las herramientas y sus comandos
+./install_ias.sh --all      # instala todas
+```
+
+Usa siempres `--help` pa ver les opciones reales.
+
+## Espeyu automáticu
+
+Sincronización bidireccional GitHub ↔ GitLab con GitHub Actions y GitLab CI. Los tokens guárden(se) como secretos (`GITLAB_TOKEN` en GitHub, `GH_TOKEN` en GitLab).
+
+- GitHub: `BENDER35/sc-ias-gratis`
+- GitLab: `BENDER_5000/sc-ias-gratis`
+
+Pa forzar una sincronización manual, executa `scripts/mirror-to-gitlab.sh` o `scripts/mirror-to-github.sh`.
+
+## Llicencia
+
+Mira el ficheru `LICENSE` del repositoriu.
