@@ -1,4 +1,9 @@
-# sc-ias-gratis
+# Mirror Status
+- GitHub: https://github.com/BENDER35/sc_ias_gratis
+- GitLab: https://gitlab.com/BENDER_5000/sc_ias_gratis
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 Instalador por terminal de CLIs de IA con **plan gratuito**, con menú interactivo, espejo automático **GitHub ⇄ GitLab**, verificación y release en ZIP.
 
